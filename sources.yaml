@@ -1,0 +1,38 @@
+# Nguồn tin Radar quét. Mỗi nguồn là một RSS/Atom feed.
+# - type: rss (mặc định) | google_news (tự dựng URL tìm kiếm Google News từ `query`)
+# - enabled: false để tạm tắt một nguồn.
+# Nguồn hỏng hoặc không truy cập được sẽ bị bỏ qua và ghi vào báo cáo, không làm dừng cả lượt chạy.
+# Hãy kiểm tra lại các URL khi chạy lần đầu: báo có thể đổi đường dẫn RSS bất cứ lúc nào.
+
+sources:
+  # --- Báo chí chính thống ---
+  - name: VnExpress - Thời sự
+    url: https://vnexpress.net/rss/thoi-su.rss
+  - name: VnExpress - Pháp luật
+    url: https://vnexpress.net/rss/phap-luat.rss
+  - name: Tuổi Trẻ - Thời sự
+    url: https://tuoitre.vn/rss/thoi-su.rss
+  - name: Tuổi Trẻ - Pháp luật
+    url: https://tuoitre.vn/rss/phap-luat.rss
+  - name: Thanh Niên - Thời sự
+    url: https://thanhnien.vn/rss/thoi-su.rss
+  - name: VietnamNet - Thời sự
+    url: https://vietnamnet.vn/rss/thoi-su.rss
+
+  # --- Chính sách ---
+  - name: Báo Chính phủ - Chính sách
+    url: https://baochinhphu.vn/rss/chinh-sach.rss
+
+  # --- Tìm kiếm theo chủ đề (Google News) ---
+  - name: Google News - Tham nhũng, lạm quyền
+    type: google_news
+    query: 'tham nhũng OR "lạm quyền" OR "lạm dụng chức vụ"'
+  - name: Google News - Minh bạch, đấu thầu
+    type: google_news
+    query: '"minh bạch" OR "chỉ định thầu" OR "kiểm toán nhà nước"'
+  - name: Google News - Dự thảo, lấy ý kiến
+    type: google_news
+    query: '"dự thảo" "lấy ý kiến" luật OR nghị định'
+  - name: Google News - Dữ liệu mở, civic tech
+    type: google_news
+    query: '"dữ liệu mở" OR "civic tech" OR "chuyển đổi số" cộng đồng'

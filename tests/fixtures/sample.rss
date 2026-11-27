@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Tin mẫu</title>
+<link>https://example.org</link>
+<description>Feed mẫu để thử Civic Radar (nội dung hư cấu)</description>
+<item>
+  <title>Khởi tố nguyên giám đốc sở vì sai phạm trong chỉ định thầu</title>
+  <link>https://example.org/tin/1</link>
+  <description><![CDATA[<p>Cơ quan điều tra khởi tố nguyên giám đốc sở X về tội vi phạm quy định về đấu thầu, gây thất thoát ngân sách.</p>]]></description>
+  <pubDate>Thu, 26 Nov 2026 08:00:00 +0700</pubDate>
+</item>
+<item>
+  <title>Bộ công bố dự thảo nghị định về công khai ngân sách, lấy ý kiến nhân dân</title>
+  <link>https://example.org/tin/2</link>
+  <description>Dự thảo yêu cầu các địa phương công khai ngân sách theo định dạng dữ liệu mở.</description>
+  <pubDate>Thu, 26 Nov 2026 09:00:00 +0700</pubDate>
+</item>
+<item>
+  <title>Thành phố mở cuộc thi hackathon về dữ liệu mở cho sinh viên</title>
+  <link>https://example.org/tin/3</link>
+  <description>Giải thưởng dành cho giải pháp civic tech sử dụng dữ liệu mở của thành phố.</description>
+  <pubDate>Wed, 25 Nov 2026 10:00:00 +0700</pubDate>
+</item>
+<item>
+  <title>Đội tuyển bóng đá thắng đậm trong trận giao hữu</title>
+  <link>https://example.org/tin/4</link>
+  <description>Trận đấu diễn ra sôi nổi.</description>
+  <pubDate>Wed, 25 Nov 2026 20:00:00 +0700</pubDate>
+</item>
+<item>
+  <title>Khởi tố nguyên giám đốc sở vì sai phạm trong chỉ định thầu</title>
+  <link>https://example.org/tin/1-trung-lap</link>
+  <description>Tin trùng tiêu đề.</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,97 @@
+# Các chủ đề Radar theo dõi.
+# - keywords: từ khóa để lọc sơ bộ (không phân biệt hoa thường, có dấu hay không dấu đều khớp).
+# - weight: độ ưu tiên của chủ đề (1.0 = bình thường).
+# Thêm, bớt hoặc sửa chủ đề cho đúng mảng bạn muốn làm nội dung.
+
+topics:
+  - id: lam-quyen
+    name: Lạm quyền & tham nhũng
+    description: Lạm dụng chức vụ, tham nhũng, nhũng nhiễu, lợi ích nhóm, sai phạm của cán bộ và cơ quan công quyền.
+    weight: 1.3
+    keywords:
+      - lạm quyền
+      - lạm dụng chức vụ
+      - tham nhũng
+      - tham ô
+      - hối lộ
+      - nhận hối lộ
+      - nhũng nhiễu
+      - lợi ích nhóm
+      - sai phạm
+      - vi phạm quy định về đấu thầu
+      - thất thoát
+      - lãng phí
+      - cố ý làm trái
+      - khởi tố
+      - kỷ luật cán bộ
+      - corruption
+      - abuse of power
+      - bribery
+
+  - id: minh-bach
+    name: Minh bạch & trách nhiệm giải trình
+    description: Công khai thông tin, ngân sách, đấu thầu, quyền tiếp cận thông tin, giám sát, thanh tra, kiểm toán.
+    weight: 1.2
+    keywords:
+      - minh bạch
+      - công khai
+      - tiếp cận thông tin
+      - giải trình
+      - thanh tra
+      - kiểm toán
+      - kiểm toán nhà nước
+      - ngân sách
+      - đấu thầu
+      - chỉ định thầu
+      - giám sát
+      - chất vấn
+      - kê khai tài sản
+      - PAPI
+      - transparency
+      - accountability
+      - public procurement
+
+  - id: chinh-sach
+    name: Chính sách & pháp luật mới
+    description: Dự thảo luật, nghị định, thông tư, lấy ý kiến nhân dân, thay đổi chính sách ảnh hưởng tới người dân.
+    weight: 1.0
+    keywords:
+      - dự thảo
+      - lấy ý kiến
+      - nghị định
+      - thông tư
+      - luật sửa đổi
+      - quốc hội thông qua
+      - có hiệu lực
+      - chính sách mới
+      - quy định mới
+      - draft law
+      - decree
+
+  - id: co-hoi
+    name: Cơ hội phát triển
+    description: Dữ liệu mở, chuyển đổi số, khởi nghiệp, quỹ, học bổng, chương trình hỗ trợ, cơ hội làm dự án vì cộng đồng.
+    weight: 1.0
+    keywords:
+      - dữ liệu mở
+      - chuyển đổi số
+      - khởi nghiệp
+      - đổi mới sáng tạo
+      - quỹ hỗ trợ
+      - tài trợ
+      - học bổng
+      - cuộc thi
+      - hackathon
+      - chương trình hỗ trợ
+      - sandbox
+      - open data
+      - civic tech
+      - grant
+
+# Mô tả ngắn về bạn: đối tượng khán giả, định dạng nội dung, thế mạnh.
+# Claude dựa vào đây để gợi ý góc tiếp cận và ý tưởng dự án phù hợp với bạn.
+profile: |
+  Người làm nội dung độc lập (bài viết, video ngắn, bản tin) cho người trẻ Việt Nam
+  quan tâm tới quản trị công. Thế mạnh: giải thích chính sách dễ hiểu, phân tích dữ liệu
+  công khai, có thể lập trình công cụ nhỏ. Muốn xây dựng uy tín quanh chủ đề minh bạch
+  và trách nhiệm giải trình, tránh nội dung giật gân.

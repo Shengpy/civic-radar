@@ -1,0 +1,27 @@
+[project]
+name = "civic-radar"
+version = "0.1.0"
+description = "Theo dõi tin tức, chính sách và dữ liệu công khai về lạm quyền, minh bạch và cơ hội phát triển."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=2.14",
+    "feedparser>=6.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+civic-radar = "civic_radar.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["civic_radar"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
